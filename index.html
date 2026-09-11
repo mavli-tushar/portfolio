@@ -3,228 +3,305 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tushar Malvi — Developer</title>
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7c3aed;--glass:rgba(255,255,255,0.03)}
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:Inter,system-ui,sans-serif;background:linear-gradient(135deg,#0f1724,#1e293b);color:#e6eef6;scroll-behavior:smooth}
-    .container{max-width:1000px;margin:36px auto;padding:24px}
-    header{display:flex;justify-content:space-between;align-items:center;position:relative;margin-bottom:28px}
-    .brand{display:flex;gap:12px;align-items:center}
-    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#2563eb);display:grid;place-items:center;font-weight:800}
-    .brand h1{font-size:20px;margin:0}
-    .brand p{font-size:13px;color:var(--muted);margin:0}
-    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
-    nav a:hover{color:#fff}
-    .menu-toggle{display:none;cursor:pointer;flex-direction:column;gap:5px}
-    .menu-toggle span{width:24px;height:3px;background:white;border-radius:3px}
-    .mobile-nav{display:none;flex-direction:column;position:absolute;top:72px;right:0;background:var(--card);padding:16px;border-radius:10px; z-index: 1;}
-    .mobile-nav a{color:#fff;text-decoration:none;margin-bottom:8px}
-
-    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-bottom:28px;padding-bottom:40px}
-
-    /* card base */
-    .card{opacity:0;transform:translateY(20px);transition:all 0.6s ease;background:var(--card);padding:20px;border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6);margin-bottom:22px;padding-bottom:40px}
-    .card.show{opacity:1;transform:translateY(0)}
-
-    .btn{padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;margin:4px 6px 0 0}
-    .btn-primary{background:linear-gradient(90deg,var(--accent),#2563eb);color:white}
-    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
-
-    .intro h1{margin:0 0 8px 0;font-size:30px}
-    .intro p{color:var(--muted);margin:0 0 12px}
-
-    .profile{display:flex;flex-direction:column;align-items:center;text-align:center}
-    .profile img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,0.04);margin-bottom:12px}
-    .profile h3{margin:0 0 6px}
-    .profile p{margin:0;color:var(--muted)}
-
-    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px}
-    .skills-list{display:flex;flex-wrap:wrap;gap:8px}
-    .skill{background:var(--glass);padding:6px 10px;border-radius:8px;font-size:13px}
-
-    /* projects stacked cards */
-    .projects-grid{display:flex;flex-direction:column;gap:18px}
-    .proj{display:flex;gap:18px;align-items:flex-start;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:12px}
-    .proj img{width:260px;height:160px;object-fit:cover;border-radius:10px;flex-shrink:0}
-    .proj-content{flex:1}
-    .proj h4{margin:0 0 8px}
-    .proj p{margin:0 0 10px;color:var(--muted)}
-    .tag{background:rgba(255,255,255,0.04);padding:6px 8px;border-radius:8px;font-size:12px;margin-right:6px;color:var(--muted)}
-
-    /* Contact form styles */
-    form.contact-form{display:flex;flex-direction:column;gap:10px;max-width:600px;margin:0 auto}
-    form.contact-form input, form.contact-form textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
-
-    .contact-links{text-align:center;margin-top:12px;color:var(--muted)}
-    .contact-links a{color:#fff;text-decoration:none;margin:0 8px}
-
-    footer{margin-top:26px;text-align:center;color:var(--muted)}
-
-    @media(max-width:880px){
-      nav{display:none}
-      .menu-toggle{display:flex}
-      .hero{grid-template-columns:1fr}
-      .proj{flex-direction:column}
-      .proj img{width:100%;height:180px}
-    }
-  </style>
+  <title>Tushar Malvi — PHP & WordPress Backend Developer</title>
+  <meta name="description" content="PHP & WordPress Backend Developer with 2.4+ years of experience building custom themes, plugins, and automation systems." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238b5cf6'/><text x='50%' y='54%' text-anchor='middle' font-family='Arial' font-weight='800' font-size='26' fill='white'>TM</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <div class="logo">TM</div>
-        <div>
-          <h1>Tushar Malvi</h1>
-          <p>PHP • WordPress • WooCommerce • ACF</p>
-        </div>
-      </div>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="menu-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
-      <div class="mobile-nav" id="mobileNav">
-        <a href="#about" onclick="toggleMenu()">About</a>
-        <a href="#projects" onclick="toggleMenu()">Projects</a>
-        <a href="#education" onclick="toggleMenu()">Education</a>
-        <a href="#contact" onclick="toggleMenu()">Contact</a>
-      </div>
-    </header>
-
-    <section class="hero">
-      <div class="card intro">
-        <h1>Hi, I’m Tushar — PHP & WordPress Developer</h1>
-        <p>I have 1 year of experience in PHP development and WordPress (WooCommerce, ACF). I build websites and automation systems that save time and eliminate repetitive manual work.</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="#projects">See my work</a>
-          <a class="btn btn-ghost" href="mailto:youremail@example.com">Email me</a>
-          <a class="btn btn-primary" href="/resume.pdf" download>Download Resume</a>
-        </div>
-      </div>
-
-      <aside class="card profile">
-        <img src="assets/images/image.png" alt="Tushar Malvi">
-        <h3>Tushar Malvi</h3>
-        <p class="muted">PHP & WordPress Developer</p>
-      </aside>
-    </section>
-
-    <section id="about" class="card two-col">
-      <div>
-        <h2>About Me</h2>
-        <p>I’m a PHP and WordPress developer with 1 year of experience, specialized in WooCommerce and ACF. I also build automation solutions with Core PHP and integrate third-party APIs to create efficient workflows.</p>
-      </div>
-      <div>
-        <h2>Skills</h2>
-        <div class="skills-list">
-          <span class="skill">PHP</span><span class="skill">WordPress</span><span class="skill">WooCommerce</span><span class="skill">ACF</span>
-          <span class="skill">Core PHP</span><span class="skill">MySQL</span><span class="skill">HTML/CSS/JS</span><span class="skill">API Integration</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="card">
-      <h2>Projects</h2>
-      <div class="projects-grid">
-        <div class="proj">
-          <img src="assets/images/roxberry-juice.png" alt="Automation Project">
-          <div class="proj-content">
-            <h4>Roxberry Juice Automation</h4>
-            <p>Built a Core PHP automation that collects customer data from CRIPS API across all US stores, merges it into a single JSON, and sends it to GoHighLevel daily via cron. GoHighLevel then sends personalized discount offers to loyalty customers. This eliminated the client’s manual process of identifying regular customers and sending offers.</p>
-            <div><span class="tag">Core PHP</span><span class="tag">API</span><span class="tag">Automation</span></div>
-          </div>
-        </div>
-
-        <div class="proj">
-          <img src="https://source.unsplash.com/800x600/?college,students" alt="College Management System">
-          <div class="proj-content">
-            <h4>College Management System (BCA Project)</h4>
-            <p>Group project for BCA (6th semester). I worked as backend developer. Implemented role-based access: Student corner (attendance & subjects), Teacher corner (manage students, marks), Admin corner (full access). Built with PHP & MySQL.</p>
-            <div><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Role-based</span></div>
-          </div>
-        </div>
-
-        <div class="proj">
-          <img src="https://source.unsplash.com/800x600/?blog,website" alt="Blog App">
-          <div class="proj-content">
-            <h4>Blog Application</h4>
-            <p>Spring Boot application with CRUD functionality and Thymeleaf templates for easy content management.</p>
-            <div><span class="tag">Java</span><span class="tag">Spring Boot</span></div>
-          </div>
-        </div>
-
-        <div class="proj">
-          <img src="https://source.unsplash.com/800x600/?ecommerce,shop" alt="Sale Campaign Management">
-          <div class="proj-content">
-            <h4>Sale Campaign Management</h4>
-            <p>API-driven system to manage 100,000+ products and create sale campaigns efficiently using Spring Boot & MySQL.</p>
-            <div><span class="tag">Java</span><span class="tag">Spring Boot</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="card">
-      <h2>Education</h2>
-      <p><strong>Bachelor of Computer Applications (BCA)</strong><br>Completed 6th Semester • Focused on backend development and software projects.</p>
-    </section>
-
-    <section id="contact" class="card">
-      <h2>Let’s Work Together</h2>
-      <p style="text-align:center">If you’re looking for a PHP/WordPress developer to build your next project or automate workflows, send me a message below — I’ll get back to you quickly.</p>
-
-      <form class="contact-form" onsubmit="sendMail(event)">
-        <input type="text" name="name" placeholder="Your name" required />
-        <input type="email" name="email" placeholder="Your email" required />
-        <input type="text" name="subject" placeholder="Subject" />
-        <textarea name="message" rows="5" placeholder="Message" required></textarea>
-        <div style="display:flex;justify-content:center;gap:10px">
-          <button class="btn btn-primary" type="submit">Send Message</button>
-          <a class="btn btn-ghost" href="mailto:youremail@example.com">Email directly</a>
-        </div>
-      </form>
-
-      <div class="contact-links">
-        GitHub: <a href="https://github.com/mavli-tushar" target="_blank">mavli-tushar</a> • LinkedIn: <a href="#" target="_blank">Your LinkedIn</a>
-      </div>
-    </section>
-
-    <footer>
-      <div>Made with ❤️ • <span class="muted">Tushar Malvi</span></div>
-    </footer>
+  <div class="page-bg" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <canvas id="stars"></canvas>
   </div>
 
-  <script>
-    function toggleMenu(){
-      const nav = document.getElementById('mobileNav');
-      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
-    }
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    function sendMail(e){
-      e.preventDefault();
-      const form = e.target;
-      const name = encodeURIComponent(form.name.value);
-      const email = encodeURIComponent(form.email.value);
-      const subject = encodeURIComponent(form.subject.value || 'Portfolio contact');
-      const message = encodeURIComponent(form.message.value + '\n\nFrom: ' + name + ' <' + email + '>');
-      // fallback to mail client
-      window.location.href = 'mailto:youremail@example.com?subject=' + subject + '&body=' + message;
-    }
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top">
+      <span class="logo">TM</span>
+      <span class="brand-copy">
+        <strong>Tushar Malvi</strong>
+        <small>PHP • WordPress • Automation</small>
+      </span>
+    </a>
 
-    // Scroll reveal
-    const cards = document.querySelectorAll('.card');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); } });
-    }, { threshold: 0.15 });
-    cards.forEach(card => observer.observe(card));
-  </script>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-sm header-cta" href="assets/resume/Tushar_Malvi_Resume.pdf" download="Tushar_Malvi_Resume.pdf">Resume</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" hidden>
+    <a href="#work">Work</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-primary" href="assets/resume/Tushar_Malvi_Resume.pdf" download="Tushar_Malvi_Resume.pdf">Download Resume</a>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Available for Senior WordPress Backend roles</p>
+        <h1>Hi, I’m Tushar — I build WordPress backends and automations that replace busywork.</h1>
+        <p class="lede">PHP & WordPress Backend Developer with <strong>2.4+ years</strong> of hands-on experience shipping custom themes, plugins, WooCommerce stores, and production automations with Twilio, Go High Level, Vapi AI, and REST APIs.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Open my work</a>
+          <a class="btn btn-ghost" href="assets/resume/Tushar_Malvi_Resume.pdf" download="Tushar_Malvi_Resume.pdf">Download Resume</a>
+          <a class="btn btn-ghost" href="mailto:malvitushar2@gmail.com">Email me</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2.4+</strong><span>Years experience</span></li>
+          <li><strong>10+</strong><span>Client sites shipped</span></li>
+          <li><strong>4</strong><span>Production automations</span></li>
+        </ul>
+      </div>
+
+      <aside class="hero-card reveal">
+        <div class="photo-ring">
+          <img src="assets/images/image.png" alt="Portrait of Tushar Malvi" />
+        </div>
+        <h2>Tushar Malvi</h2>
+        <p>PHP & WordPress Backend Developer</p>
+        <p class="hero-meta">Geek Web Solution · On-site · Surat, IN</p>
+        <div class="socials">
+          <a href="mailto:malvitushar2@gmail.com">Email</a>
+          <a href="tel:+917359869984">Call</a>
+          <a href="https://www.linkedin.com/in/tushar-malvi-89313a266" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/mavli-tushar" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </aside>
+
+      <a class="scroll-hint" href="#work">
+        <span>Scroll to open the folder</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>A folder of the systems I actually shipped</h2>
+        <p>Scroll in, let it land, then click the folder. Each file opens a project preview — tap any diagram to view it full screen.</p>
+      </div>
+
+      <div class="folder-stage" id="folderStage">
+        <p class="folder-hint" id="folderHint">A project folder is on its way…</p>
+
+        <div class="folder-scene">
+          <div class="project-files" id="projectFiles" aria-hidden="true"></div>
+
+          <button class="folder" id="workFolder" aria-expanded="false" aria-controls="projectFiles">
+            <div class="folder-shadow"></div>
+            <div class="folder-back"></div>
+            <div class="folder-papers"></div>
+            <div class="folder-tab">WORK</div>
+            <div class="folder-front">
+              <span>Tushar / Projects</span>
+              <small>5 case files</small>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section-head reveal">
+        <p class="eyebrow">Interactive timeline</p>
+        <h2>From BCA to production backend work</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">Jul 2021</span>
+          <h3>Started BCA</h3>
+          <p>Veer Narmad South Gujarat University, Surat. Coursework in DSA, DBMS, and web development.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">2024</span>
+          <h3>Completed BCA</h3>
+          <p>Finished the degree with a backend focus and moved straight into client WordPress work.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">May 2024</span>
+          <h3>Joined Geek Web Solution</h3>
+          <p>Joined as a WordPress Backend Developer — custom themes, plugins, WooCommerce, ACF, and office-based client work in Surat.</p>
+        </li>
+        <li class="reveal current">
+          <span class="when">Present</span>
+          <h3>WordPress Backend Developer</h3>
+          <p>Still at Geek Web Solution: WordPress backend work with ACF, plus custom PHP-based client projects.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I use to ship reliable WordPress backends</h2>
+      </div>
+      <div class="skills-wrap">
+        <canvas id="skillParticles" aria-hidden="true"></canvas>
+        <div class="skill-groups">
+          <article class="reveal">
+            <h3>WordPress</h3>
+            <div class="chips">
+              <span>Custom themes</span><span>Custom plugins</span><span>ACF</span><span>WooCommerce</span><span>Kadence</span><span>Elementor</span><span>Contact Form 7</span><span>Ninja Forms</span>
+            </div>
+          </article>
+          <article class="reveal">
+            <h3>Languages & tools</h3>
+            <div class="chips">
+              <span>PHP 8 (OOP)</span><span>JavaScript</span><span>jQuery</span><span>HTML</span><span>CSS</span><span>SQL</span><span>MySQL</span><span>Composer</span><span>PSR-4</span><span>AJAX</span><span>WP Cron</span><span>REST APIs</span>
+            </div>
+          </article>
+          <article class="reveal">
+            <h3>Automation & APIs</h3>
+            <div class="chips">
+              <span>Twilio WhatsApp</span><span>Twilio Content API</span><span>Go High Level</span><span>Vapi AI</span><span>Crisp POS</span><span>Monday.com</span><span>Podio</span><span>Google Sheets</span><span>Dropbox API</span>
+            </div>
+          </article>
+          <article class="reveal">
+            <h3>Delivery</h3>
+            <div class="chips">
+              <span>SiteGround</span><span>InMotion</span><span>Hostinger</span><span>Elementor Hosting</span><span>WordPress Coding Standards</span><span>Security hardening</span><span>PageSpeed</span><span>Git</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sphere-section" id="stack">
+      <div class="section-head reveal">
+        <p class="eyebrow">Tech sphere</p>
+        <h2>A 3D stack I keep in motion</h2>
+        <p>Move your mouse over the ball to spin it. These are the tools I use on WordPress and custom PHP projects.</p>
+      </div>
+      <div class="sphere-wrap reveal">
+        <div class="tech-sphere" id="techSphere"></div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>What I do every week</h2>
+      </div>
+
+      <article class="job-card reveal">
+        <div class="job-top">
+          <div>
+            <p class="eyebrow">Full-time · On-site · Surat</p>
+            <h3>WordPress Backend Developer</h3>
+            <p class="company">Geek Web Solution</p>
+          </div>
+          <span class="when">May 2024 — Present</span>
+        </div>
+        <ul>
+          <li>Built and maintained custom WordPress sites — themes, ACF field groups, WooCommerce stores, and Kadence builds tailored to each client.</li>
+          <li>Developed plugins from scratch and customized existing plugins for client-specific workflows.</li>
+          <li>Hardened admin access and form/input handling after finding security issues across multiple client sites.</li>
+          <li>Kept PageSpeed scores healthy and followed WordPress Coding Standards on every build.</li>
+          <li>Migrated sites across SiteGround, InMotion, Hostinger, and Elementor Hosting with zero data loss.</li>
+          <li>Also ship custom PHP-based client projects — cron jobs, Composer/OOP backends, and REST API integrations.</li>
+        </ul>
+      </article>
+
+      <div class="two-up">
+        <article class="panel reveal">
+          <h3>Production sites</h3>
+          <ul class="link-list">
+            <li><a href="https://somethingaboutrocks.com" target="_blank" rel="noreferrer">somethingaboutrocks.com</a><span>Custom theming, WooCommerce, ACF</span></li>
+            <li><a href="https://clubfootsolutions.org" target="_blank" rel="noreferrer">clubfootsolutions.org</a><span>Custom theme, WooCommerce, ACF</span></li>
+            <li><a href="https://aplusgaragedoor.com" target="_blank" rel="noreferrer">aplusgaragedoor.com</a><span>Kadence, ACF</span></li>
+          </ul>
+        </article>
+        <article class="panel reveal">
+          <h3>Company plugins I contribute to</h3>
+          <p class="muted">Geek Web Solution plugins. I contribute to these and several others.</p>
+          <ul class="link-list">
+            <li><a href="https://github.com/geekwebsolution/woo-donations" target="_blank" rel="noreferrer">woo-donations</a><span>Donation flows on WooCommerce checkouts</span></li>
+            <li><a href="https://github.com/geekwebsolution/password-protected-woo-store" target="_blank" rel="noreferrer">password-protected-woo-store</a><span>Gated catalog and checkout access</span></li>
+            <li><a href="https://github.com/geekwebsolution/email-verification-for-contact-form-7" target="_blank" rel="noreferrer">email-verification-for-contact-form-7</a><span>Verified submissions before they hit the inbox</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="panel education reveal" id="education">
+        <p class="eyebrow">Education</p>
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Veer Narmad South Gujarat University, Surat — July 2021 – 2024 (Completed)</p>
+        <p class="muted">Relevant coursework: Data Structures and Algorithms, Database Management Systems, Web Development</p>
+      </article>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s build the next backend, plugin, or automation</h2>
+        <p>If you need a WordPress developer who can own themes, plugins, and the messy API work in between, send a note. I reply quickly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm">
+          <label>Name<input type="text" name="name" required autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+          <label>Subject<input type="text" name="subject" placeholder="Role, project, or idea" /></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+
+        <aside class="contact-card reveal">
+          <a href="mailto:malvitushar2@gmail.com">malvitushar2@gmail.com</a>
+          <a href="tel:+917359869984">+91 73598 69984</a>
+          <a href="https://www.linkedin.com/in/tushar-malvi-89313a266" target="_blank" rel="noreferrer">LinkedIn profile</a>
+          <a href="https://github.com/mavli-tushar" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn btn-primary" href="assets/resume/Tushar_Malvi_Resume.pdf" download="Tushar_Malvi_Resume.pdf">Download Resume (PDF)</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tushar Malvi · Built as a living portfolio of shipped work</p>
+  </footer>
+
+  <div class="project-modal" id="projectModal" hidden>
+    <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="projectTitle">
+      <button class="icon-close" id="closeProject" aria-label="Close project">×</button>
+      <button class="project-image" id="openLightbox" type="button" aria-label="Open project image">
+        <img id="projectImage" alt="" />
+        <span>Click to enlarge</span>
+      </button>
+      <div class="project-body">
+        <p class="eyebrow" id="projectEyebrow"></p>
+        <h3 id="projectTitle"></h3>
+        <p id="projectText"></p>
+        <ul id="projectPoints"></ul>
+        <div class="tags" id="projectTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="icon-close" id="closeLightbox" aria-label="Close image">×</button>
+    <img id="lightboxImage" alt="" />
+  </div>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
-
-
