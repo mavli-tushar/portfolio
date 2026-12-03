@@ -162,10 +162,11 @@ p { color: var(--muted); }
 .section-head { max-width: 760px; margin-bottom: 36px; }
 .section-head p { margin-top: 10px; }
 
-.work { min-height: 100vh; overflow: hidden; }
+.work { min-height: auto; overflow: hidden; }
 .folder-stage {
-  min-height: 680px;
+  min-height: 420px;
   display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  transition: min-height 0.6s ease;
   position: relative;
   overflow: hidden;
 }
@@ -175,9 +176,10 @@ p { color: var(--muted); }
 }
 .folder-scene {
   width: min(980px, 100%);
-  height: 560px;
+  height: 380px;
   position: relative;
   perspective: 1100px;
+  transition: height 0.6s ease;
 }
 .folder {
   position: absolute; left: 50%; bottom: 36px;
@@ -264,6 +266,15 @@ p { color: var(--muted); }
 .project-file strong { display: block; margin-top: 8px; font-size: 13px; line-height: 1.3; }
 .project-file small { color: #6b7280; font-size: 11px; }
 .project-file:hover { z-index: 3; }
+
+/* Give the closed folder a compact layout and expand only when opened. */
+.folder-stage:has(.project-files.is-open) {
+  min-height: 620px;
+}
+
+.folder-stage:has(.project-files.is-open) .folder-scene {
+  height: 560px;
+}
 
 .timeline {
   list-style: none;
@@ -432,6 +443,12 @@ p { color: var(--muted); }
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+  .folder-stage:has(.project-files.is-open) {
+    min-height: 0;
+  }
+  .folder-stage:has(.project-files.is-open) .folder-scene {
+    height: auto;
   }
   .folder {
     position: relative;
